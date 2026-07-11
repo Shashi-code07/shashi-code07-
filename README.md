@@ -1,15 +1,18 @@
+
+**About Me!!**
+
 Hi 👋, I'm Shashi Tiwari 
 
 Email Me 👉 ✉️ shashitiwarishashi9120@gmail.com For Collaboration/Project or Anything Else. 😊😊
 
-🔭 I’m currently working on: Enter your project info here
-🌱 I’m currently learning: Enter your tech here
-👯 I’m looking to collaborate on: Enter your project name and info
-🤔 I’m looking for help with: Your project here
-💬 Ask me about: Collaboration, Tech Support
-📫 How to reach me: Enter your email here
-😄 Pronouns: shinchan
-⚡ Fun fact: I Love Tech and Tech Love 
+💻 Computer Science Student passionate about building meaningful digital experiences.
+
+🚀 Currently learning C, Java, and Python while strengthening my problem-solving skills.
+
+🎨 Enthusiastic about UI/UX Design and Digital Art, where creativity meets technology.
+
+🌱 Always exploring new technologies, creating projects, and growing one commit at a time.
+
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shashi-code07 ) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/shashicode07) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@chitrakalabyshashi ) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shashitiwarishashi9120@gmail.com) 
