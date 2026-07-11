@@ -23,7 +23,13 @@ Email Me 👉 ✉️ shashitiwarishashi9120@gmail.com For Collaboration/Project 
 ![](https://github-readme-stats.shion.dev/api?username=shashi-code07&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=shashi-code07&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=shashi-code07&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-name: Generate Snake Animation
+
+<!-- Snake Game Repo View -->
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
+
 
 
 ## 🏆 GitHub Trophies
